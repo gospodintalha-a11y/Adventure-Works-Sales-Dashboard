@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard showing sales performance across three fiscal years.
 
-![Dashboard](dashboard.png)
+![Dashboard](Adventure%20Works%20Sales%20Dashboard.png)
 
 ## What it shows
 - **Total Sales:** $110M across about 121,000 order lines
